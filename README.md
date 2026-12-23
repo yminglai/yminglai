@@ -15,6 +15,8 @@ Two questions drive my research:
 
 | Project | What it is | Links |
 | --- | --- | --- |
+| **Enterprise Atlas: Agentic Co.** (2026) | Would you hire this agent? An enterprise agent benchmark built from five years of a real company's records; the best of 14 frontier models reliably completes only 5 of 55 tasks. Co-first author. | [paper](https://ymingl.com/agentic-co/) · [pdf](https://ymingl.com/agentic-co/enterprise-atlas-agentic-co.pdf) · [site](https://labs.scale.com/agentco) · [blog](https://labs.scale.com/blog/agentic-co) |
+| **TaxoSAE** (EMNLP 2026) | Sparse autoencoders that encode is-a taxonomies in the feature space, for taxonomy-consistent readout and scoped control. | [paper](https://arxiv.org/abs/2610.31894) |
 | **Rubric Dropout** (2026) | A one-line fix for reward hacking in rubric-as-reward RL: drop a random subset of rubric criteria at every training step. | [paper](https://arxiv.org/abs/2608.11669) |
 | **From Copying to Composition** (2026) | A controlled study, across 17 models, of how language models develop in-context learning. | [paper](https://arxiv.org/abs/2610.19113) |
 | **AlignSAE** (TMLR 2026) | Sparse autoencoders whose features are aligned to human-defined concepts, enabling causal "concept swaps". | [paper](https://arxiv.org/abs/2512.02004) · [code](https://github.com/yminglai/AlignSAE) · [site](https://ymingl.com/alignsae-site/) |
